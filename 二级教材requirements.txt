@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+seaborn>=0.13
+scipy>=1.14
+statsmodels>=0.14
+scikit-learn>=1.5
+openpyxl>=3.1
+factor_analyzer>=0.5
+fa-kit>=0.1
+pydotplus>=2.0
+pyreadstat>=1.2
