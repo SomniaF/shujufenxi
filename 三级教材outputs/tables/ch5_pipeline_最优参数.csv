@@ -1,0 +1,4 @@
+﻿参数,取值
+col_trans__num_imp__strategy,mean
+lr__C,1.4000000000000004
+lr__class_weight,None

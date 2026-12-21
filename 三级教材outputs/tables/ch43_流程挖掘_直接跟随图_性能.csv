@@ -1,0 +1,17 @@
+﻿source,target,seconds
+decide,pay compensation,514160.0
+examine casually,decide,375420.0
+examine thoroughly,check ticket,309090.0
+reinitiate request,check ticket,252900.0
+check ticket,decide,181960.0
+decide,reject request,154240.0
+check ticket,examine thoroughly,95820.0
+check ticket,examine casually,92430.0
+register request,examine thoroughly,83040.0
+examine thoroughly,decide,76740.0
+reinitiate request,examine casually,73080.0
+decide,reinitiate request,66400.0
+examine casually,check ticket,47970.0
+register request,check ticket,39120.0
+register request,examine casually,32240.0
+reinitiate request,examine thoroughly,2880.0

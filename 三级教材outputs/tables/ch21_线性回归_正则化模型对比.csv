@@ -1,0 +1,4 @@
+﻿模型,最优alpha,R2
+岭回归 RidgeCV,54.6228,0.4373
+Lasso LassoCV,0.0327,0.4722
+弹性网络 ElasticNetCV,0.1013,0.404

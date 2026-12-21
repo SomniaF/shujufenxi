@@ -1,0 +1,9 @@
+﻿特征,重要性
+marital,0.2974
+risk_score,0.2781
+loan_ratio,0.1714
+home_value,0.1176
+HH_adults_num,0.0889
+HH_grandparent,0.0327
+HH_head_age,0.0084
+age,0.0055

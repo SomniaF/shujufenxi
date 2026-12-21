@@ -1,0 +1,6 @@
+﻿模型,测试集AUC,测试集AP,训练集AUC,最优参数
+决策树,0.6302,0.2612,0.6846,"{'class_weight': {0: 1, 1: 1}, 'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 2, 'min_samples_split': 2}"
+随机森林,0.63,0.2612,0.6845,"{'criterion': 'gini', 'max_depth': 8, 'max_features': 0.5, 'min_samples_split': 2, 'n_estimators': 13}"
+AdaBoost,0.6684,0.2614,0.6769,"{'learning_rate': 0.5, 'n_estimators': 15}"
+XGBoost,0.6292,0.2612,0.6839,"{'learning_rate': 0.5, 'max_depth': 2, 'n_estimators': 50, 'reg_lambda': np.float64(0.01)}"
+LightGBM,0.6448,0.2613,0.6815,"{'cat_smooth': np.float64(4.711027226279464), 'colsample_bytree': 0.5, 'learning_rate': 0.08, 'max_depth': 2, 'min_child_samples': 10, 'n_estimators': 86, 'num_leaves': 46, 'reg_alpha': np.float64(1.566483141076886), 'reg_lambda': np.float64(1.231772674836825), 'subsample': 0.5}"

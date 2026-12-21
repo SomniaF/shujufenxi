@@ -1,0 +1,8 @@
+﻿方法,类别0数量,类别1数量,少数类占比
+原始,1000,100,0.0909
+SMOTE(strategy=0.5),1000,500,0.3333
+RandomUnderSampler(0.3),333,100,0.2309
+TomekLinks,969,100,0.0935
+EditedNearestNeighbours(k=20),695,100,0.1258
+SMOTETomek,948,948,0.5
+SMOTEENN,794,789,0.4984

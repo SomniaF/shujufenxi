@@ -1,0 +1,5 @@
+﻿模型,测试集AUC,测试集AP,训练集AUC,最优参数
+KNN,0.6296,0.2611,0.6022,{'n_neighbors': 3}
+朴素贝叶斯,0.6438,0.2613,0.6798,MultinomialNB 默认参数
+SVM,0.6312,0.2643,0.543,"{'C': 1.0, 'gamma': 0.05, 'kernel': 'rbf'}"
+MLP,0.6862,0.2634,0.6664,"{'activation': 'relu', 'alpha': np.float64(0.7455885152797992), 'hidden_layer_sizes': (10,)}"

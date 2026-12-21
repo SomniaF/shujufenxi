@@ -1,0 +1,10 @@
+﻿变量,排名,是否保留
+Age,2,False
+Income,1,True
+dist_home_val,5,False
+dist_avg_income,1,True
+high_avg,6,False
+gender,3,False
+Ownrent,4,False
+Selfempl,1,True
+edu_class,1,True

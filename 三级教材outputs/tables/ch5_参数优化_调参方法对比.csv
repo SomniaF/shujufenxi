@@ -1,0 +1,5 @@
+﻿方法,测试集AUC,最优参数
+网格搜索 GridSearchCV,0.7041,"{'colsample_bytree': 0.9, 'max_depth': np.int64(3), 'n_estimators': np.int64(140), 'subsample': 0.8}"
+减半搜索 HalvingGridSearchCV,0.7027,"{'colsample_bytree': 0.6, 'max_depth': np.int64(3), 'n_estimators': np.int64(110), 'subsample': 0.8}"
+随机搜索 RandomizedSearchCV,0.705,"{'colsample_bytree': np.float64(0.5673169360909149), 'max_depth': np.int64(3), 'n_estimators': np.int64(126), 'subsample': np.float64(0.8616772264643089)}"
+贝叶斯优化 Optuna/TPE,0.7106,"{'lambda_l2': 4.224518600554663, 'num_leaves': 17, 'feature_fraction': 0.6150863620131468, 'bagging_fraction': 0.9451205644503529}"

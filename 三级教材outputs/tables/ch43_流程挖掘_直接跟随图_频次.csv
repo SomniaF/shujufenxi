@@ -1,0 +1,17 @@
+﻿source,target,frequency
+check ticket,decide,6
+examine casually,check ticket,4
+register request,examine casually,3
+decide,reinitiate request,3
+decide,pay compensation,3
+decide,reject request,3
+register request,check ticket,2
+examine thoroughly,check ticket,2
+examine casually,decide,2
+check ticket,examine casually,2
+reinitiate request,examine thoroughly,1
+register request,examine thoroughly,1
+reinitiate request,check ticket,1
+reinitiate request,examine casually,1
+check ticket,examine thoroughly,1
+examine thoroughly,decide,1

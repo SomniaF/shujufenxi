@@ -1,0 +1,7 @@
+﻿配置,测试集AUC
+HistGradientBoostingClassifier,0.712
+LGBMClassifier 默认参数,0.712
+lightgbm.train 默认参数,0.7089
+early_stopping(200轮上限),0.7071
+单调约束,0.7066
+交互约束,0.5257
